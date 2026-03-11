@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background: url("https://images.unsplash.com/photo-1542291026-7eec264c27ff") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .hero img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* Six-column grid for products */
+    .products .row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .products .column {
+      flex: 0 0 calc(100% / 6); /* six items per row */
+      box-sizing: border-box;
+      padding: 10px;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .product-card {
+      text-align: center;
+    }
+  </style>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <header class="glass-header">
+    <h1>ShopEase</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="content.html">Content</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero glass">
+    <div class="row">
+      <div class="column">
+        <div class="glass-card">
+          <h2>Discover the Best Deals 🎉</h2>
+          <p>Exclusive offers waiting for you ✨</p>
+        </div>
+        <h2>Discover the Best Deals</h2>
+        <p>
+          ShopEase brings you curated collections of fashion, electronics, and more.
+          he phrase “discover the best deals” is more than just a call-to-action—it’s an invitation to excitement 🎉 and exploration. It sparks curiosity by suggesting that hidden treasures 💎 are waiting to be uncovered, while reassuring the audience that what they’ll find are truly valuable offers. The simplicity of the wording makes it memorable and effective in promotions, banners, or advertisements 🛍️. By emphasizing discovery, it creates a sense of adventure, and by promising the “best deals,” it builds trust that the savings are genuine and worthwhile. Altogether, it’s a concise yet persuasive message that motivates people to engage, explore, and take advantage of opportunities ✨
+          Exclusive sales are all about creating excitement 🎉, urgency ⏳, and a sense of privilege 🔑. They make customers feel special 🌟 by offering deals that aren’t available to everyone, often tied to limited-time promotions 🕒, members-only discounts 🛍️, or early access 🚀 to new collections. The word “exclusive” itself adds prestige 👑, making the offers feel rare 💎 and desirable. By combining scarcity with value 💰, exclusive sales encourage quick decisions and boost engagement. Altogether, they signal premium opportunities ✨, unique benefits 🎁, and the thrill of grabbing something extraordinary 🔥 before it’s gone...
+        </p>
+        <button onclick="animateButton()">Shop Now</button>
+      </div>
+      <div class="column">
+        <img src="https://watermark.lovepik.com/photo/40008/0007.jpg_wh1200.jpg"
+             style="height:800px; width:auto;" 
+             alt="Portrait Image">
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Section -->
+  <section class="products">
+    <h2>Featured Products</h2>
+    <div class="row">
+      <div class="column glass product-card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="Smartphone">
+        <h3>Smartphone</h3>
+        <p>$199</p>
+      </div>
+
+      <div class="column glass product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtP_JUxOMiIXpMhSCGHK_KW_YZhfHAUG8dnA&s" alt="Wireless Headphones">
+        <h3>Wireless Headphones</h3>
+        <p>$149</p>
+      </div>
+
+      <div class="column glass product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHs3mG16-PsXtB49KNHh-ObbJ_4WrMA1gpsQ&s" alt="Digital Camera">
+        <h3>Digital Camera</h3>
+        <p>$299</p>
+      </div>
+
+      <div class="column glass product-card">
+        <img src="https://th.bing.com/th/id/OIP.qQn9nmBBbrck7lhnsKqcLAHaI_?w=142&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Joystick">
+        <h3>Joystick</h3>
+        <p>$500</p>
+      </div>
+
+      <div class="column glass product-card">
+        <img src="https://th.bing.com/th/id/OIP.4hR5Aj4xqLLV5vFzkgasqAHaEK?w=272&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Alexa">
+        <h3>Alexa</h3>
+        <p>$170</p>
+      </div>
+
+      <div class="column glass product-card">
+        <img src="https://th.bing.com/th/id/OIP.3abzFrRTsw_r77fNtDXwAgHaCW?w=249&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Television">
+        <h3>Television</h3>
+        <p>$900</p>
+      </div>
+
+      <!-- Continue adding products, they will automatically align six per row -->
+      <div class="column glass product-card">
+        <img src="https://th.bing.com/th/id/OIP.SDDN2w9Zi9Pmp1wp3coZ6wHaFj?w=180&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Laptop">
+        <h3>Laptop</h3>
+        <p>$600</p>
+      </div>
+
+      <div class="column glass product-card">
+        <img src="https://th.bing.com/th/id/OIP.a1oeGLq-EovAhpEeD4HPswHaD2?w=323&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Smart Glasses">
+        <h3>Smart Glasses</h3>
+        <p>$70</p>
+      </div>
+
+      <div class="column glass product-card">
+        <img src="https://th.bing.com/th/id/OIP.4hR5Aj4xqLLV5vFzkgasqAHaEK?w=272&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Router">
+        <h3>Router</h3>
+        <p>$150</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="inline-footer">
+    <p>Email: support@shopease.com | Phone: +91 98765 43210 | © 2026 ShopEase. All rights reserved.</p>
+  </footer>
+</body>
+</html>
